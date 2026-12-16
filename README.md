@@ -274,8 +274,6 @@ Future versions of this project could include:
 
 # Author / Autor
 
-**Roberto Leonel Stefan**
-
-Embedded Systems Engineering
+**Roberto L. Stefan** Electrical Engineering Student
 
 February 10, 2026
