@@ -78,7 +78,7 @@ Watch the system operating in the video below:
 
 Assista ao sistema em funcionamento no vídeo abaixo:
 
-https://www.youtube.com/watch?v=cBljlx1Ge4c
+https://youtu.be/XdiuNFhgIvc
 
 ---
 
