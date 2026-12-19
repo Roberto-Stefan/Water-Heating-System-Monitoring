@@ -274,6 +274,6 @@ Future versions of this project could include:
 
 # Author / Autor
 
-Roberto L. Stefan - Electrical Engineering Student
+Roberto L. Stefan - Electrical Engineering 
 
 February 10, 2026
